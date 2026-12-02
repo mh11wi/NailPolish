@@ -6237,5 +6237,25 @@
     "color": "Grungy deep mauve jelly with blue micro-shimmer",
     "numCoats": "3",
     "collection": "Holo Taco x Safiya Volume II (2026)"
+  },
+  {
+    "id": "617",
+    "name": "This is Fine",
+    "brand": "Holo Taco",
+    "type": "Metallic Flakie",
+    "colorFamily": "Green",
+    "color": "Multichrome metallic flakes that shifts between green, gold, orange and red",
+    "numCoats": "2",
+    "collection": "Brainrot (2026)"
+  },
+  {
+    "id": "618",
+    "name": "Overstimulated.exe",
+    "brand": "Holo Taco",
+    "type": "Glitter & Sparkle",
+    "colorFamily": "Grey",
+    "color": "Multi-coloured matte micro-glitter",
+    "numCoats": "3",
+    "collection": "Brainrot (2026)"
   }
 ]
