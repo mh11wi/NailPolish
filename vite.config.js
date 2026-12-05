@@ -8,6 +8,14 @@ export default defineConfig(({ command, mode }) => {
   
 	return {
 		base: "https://mh11wi.github.io/NailPolish/",
+    build: {
+      rollupOptions: {
+        input: {
+          main: 'index.html',
+          embed: 'embed.html'
+        }
+      }
+    },
 		plugins: [vue({
 			template: {
 				compilerOptions: {

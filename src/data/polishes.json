@@ -98,7 +98,8 @@
     "color": "Bright cyan blue",
     "numCoats": "2",
     "collection": "Unicorn Dream (2021)",
-    "hex": "6ECFEF"
+    "hex": "6ECFEF",
+    "offset": "50"
   },
   {
     "id": "11",
@@ -109,7 +110,8 @@
     "color": "Cool-toned bubblegum pink",
     "numCoats": "2",
     "collection": "Unicorn Dream (2021)",
-    "hex": "F0B9D9"
+    "hex": "F0B9D9",
+    "offset": "25"
   },
   {
     "id": "12",
@@ -228,90 +230,110 @@
     "name": "Linear Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver linear holographic topper",
     "numCoats": "1",
-    "collection": "Launch (2019)"
+    "collection": "Launch (2019)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "24",
     "name": "Scattered Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver scattered holographic topper",
     "numCoats": "1",
-    "collection": "Launch (2019)"
+    "collection": "Launch (2019)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "25",
     "name": "Flakie Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver holographic flakie topper",
     "numCoats": "1",
-    "collection": "Launch (2019)"
+    "collection": "Launch (2019)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "26",
     "name": "Aurora Unicorn Skin",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Purple",
+    "color": "Purple-blue iridescent flake topper",
     "numCoats": "1",
-    "collection": "Unicorn Skin (2020)"
+    "collection": "Unicorn Skin (2020)",
+    "subType": "Iridescent Flakie",
+    "base": "32",
+    "offset": "50"
   },
   {
     "id": "27",
     "name": "Cosmic Unicorn Skin",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink-purple iridescent flake topper",
     "numCoats": "1",
-    "collection": "Unicorn Skin (2020)"
+    "collection": "Unicorn Skin (2020)",
+    "subType": "Iridescent Flakie",
+    "base": "32"
   },
   {
     "id": "28",
     "name": "Solar Unicorn Skin",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Red",
+    "color": "Red-orange iridescent flake topper",
     "numCoats": "1",
-    "collection": "Unicorn Skin (2020)"
+    "collection": "Unicorn Skin (2020)",
+    "subType": "Iridescent Flakie",
+    "base": "32"
   },
   {
     "id": "29",
     "name": "Lunar Unicorn Skin",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Yellow",
+    "color": "Yellow-green iridescent flake topper",
     "numCoats": "1",
-    "collection": "Unicorn Dream (2021)"
+    "collection": "Unicorn Dream (2021)",
+    "subType": "Iridescent Flakie",
+    "base": "32"
   },
   {
     "id": "30",
     "name": "Galactic Unicorn Skin",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Green",
+    "color": "Green-blue iridescent flake topper",
     "numCoats": "1",
-    "collection": "Unicorn Dream (2021)"
+    "collection": "Unicorn Dream (2021)",
+    "subType": "Iridescent Flakie",
+    "base": "32",
+    "offset": "-20"
   },
   {
     "id": "31",
     "name": "Sonic Unicorn Skin",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue-indigo iridescent flake topper",
     "numCoats": "1",
-    "collection": "Unicorn Dream (2021)"
+    "collection": "Unicorn Dream (2021)",
+    "subType": "Iridescent Flakie",
+    "base": "32"
   },
   {
     "id": "32",
@@ -413,7 +435,8 @@
     "colorFamily": "Green",
     "color": "Khaki green with red shimmer and scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Maison (2017)"
+    "collection": "Maison (2017)",
+    "offset": "50"
   },
   {
     "id": "42",
@@ -465,7 +488,8 @@
     "colorFamily": "Pink",
     "color": "Pink to purple with scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Celestial (2019)"
+    "collection": "Celestial (2019)",
+    "offset": "50"
   },
   {
     "id": "47",
@@ -475,7 +499,8 @@
     "colorFamily": "Blue",
     "color": "Turquoise to violet with scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Celestial (2019)"
+    "collection": "Celestial (2019)",
+    "offset": "50"
   },
   {
     "id": "48",
@@ -485,7 +510,8 @@
     "colorFamily": "Blue",
     "color": "Teal to black with white hex glitters and iridescent flakes",
     "numCoats": "3",
-    "collection": "Winter 2021"
+    "collection": "Winter 2021",
+    "offset": "50"
   },
   {
     "id": "49",
@@ -495,7 +521,8 @@
     "colorFamily": "Silver",
     "color": "Silver to bordeaux purple with linear holographic glitters",
     "numCoats": "3",
-    "collection": "Winter 2021"
+    "collection": "Winter 2021",
+    "offset": "50"
   },
   {
     "id": "50",
@@ -506,7 +533,8 @@
     "color": "Sheer to royal blue thermal with glitters; purple shades in the sun",
     "numCoats": "3",
     "collection": "Conversion (2016)",
-    "suffix": "-sun"
+    "suffix": "-sun",
+    "offset": "55"
   },
   {
     "id": "51",
@@ -566,7 +594,8 @@
     "colorFamily": "Black",
     "color": "Black with a silver highlight, copper shimmer and holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "25"
   },
   {
     "id": "57",
@@ -576,7 +605,8 @@
     "colorFamily": "Orange",
     "color": "Deep rust with a red-orange highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "25"
   },
   {
     "id": "58",
@@ -586,7 +616,8 @@
     "colorFamily": "Blue",
     "color": "Teal with an aqua to purple shifting highlight and holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "20"
   },
   {
     "id": "59",
@@ -596,7 +627,8 @@
     "colorFamily": "Red",
     "color": "Crimson with a red highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "25"
   },
   {
     "id": "60",
@@ -606,7 +638,8 @@
     "colorFamily": "Orange",
     "color": "Amber with a golden orange highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "20"
   },
   {
     "id": "61",
@@ -616,7 +649,8 @@
     "colorFamily": "Purple",
     "color": "Deep purple with a magenta highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "20"
   },
   {
     "id": "62",
@@ -626,7 +660,8 @@
     "colorFamily": "Blue",
     "color": "Light blue with a foil-silver highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "20"
   },
   {
     "id": "63",
@@ -636,7 +671,8 @@
     "colorFamily": "Blue",
     "color": "Dark sapphire with a blue highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2020)"
+    "collection": "The Planets (2020)",
+    "offset": "25"
   },
   {
     "id": "64",
@@ -956,30 +992,36 @@
     "name": "Blue Flakie Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue holographic flakie topper",
     "numCoats": "1",
-    "collection": "1st Anniversary (2020)"
+    "collection": "1st Anniversary (2020)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "96",
     "name": "Gold Flakie Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Gold holographic flakie topper",
     "numCoats": "1",
-    "collection": "1st Anniversary (2020)"
+    "collection": "1st Anniversary (2020)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "97",
     "name": "Purple Flakie Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Purple",
+    "color": "Purple holographic flakie topper",
     "numCoats": "1",
-    "collection": "1st Anniversary (2020)"
+    "collection": "1st Anniversary (2020)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "98",
@@ -1051,7 +1093,8 @@
     "colorFamily": "Pink",
     "color": "Pale lilac 'frosted metal'",
     "numCoats": "3",
-    "collection": "Frosted Metals (2020)"
+    "collection": "Frosted Metals (2020)",
+    "description": "Pale lilac with silver flakes"
   },
   {
     "id": "105",
@@ -1061,7 +1104,8 @@
     "colorFamily": "Green",
     "color": "Mint green 'frosted metal'",
     "numCoats": "3",
-    "collection": "Frosted Metals (2020)"
+    "collection": "Frosted Metals (2020)",
+    "description": "Mint green with silver flakes"
   },
   {
     "id": "106",
@@ -1071,7 +1115,8 @@
     "colorFamily": "Blue",
     "color": "Dusky blue with orange-to-pink shimmer and holographic flakes",
     "numCoats": "2",
-    "collection": "Southwest Sunset (2018)"
+    "collection": "Southwest Sunset (2018)",
+    "offset": "25"
   },
   {
     "id": "107",
@@ -1118,10 +1163,12 @@
     "name": "Everything Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Rainbow",
+    "color": "Holographic and iridescent flake topper",
     "numCoats": "1",
-    "collection": "2nd Anniversary: Remix (2021)"
+    "collection": "2nd Anniversary: Remix (2021)",
+    "subType": "Iridescent Flakie",
+    "base": "32"
   },
   {
     "id": "112", 
@@ -1141,7 +1188,8 @@
     "colorFamily": "Grey",
     "color": "Carbon steel 'frosted metal' with a dark purple undertone",
     "numCoats": "2",
-    "collection": "2nd Anniversary: Remix (2021)"
+    "collection": "2nd Anniversary: Remix (2021)",
+    "description": "Carbon steel with a dark purple undertone and silver flakes"
   },
   {
     "id": "114",
@@ -1171,7 +1219,8 @@
     "colorFamily": "Green",
     "color": "Bright lime green with gold shimmer",
     "numCoats": "2",
-    "collection": "ORLY x Kelli Marissa (2021)"
+    "collection": "ORLY x Kelli Marissa (2021)",
+    "offset": "50"
   },
   {
     "id": "117",
@@ -1403,7 +1452,8 @@
     "colorFamily": "Purple",
     "color": "Purple crelly base with matte red hex glitters",
     "numCoats": "3",
-    "collection": "Summer Flowers (2021)"
+    "collection": "Summer Flowers (2021)",
+    "offset": "25"
   },
   {
     "id": "139",
@@ -1525,20 +1575,25 @@
     "name": "Diamond Flake Holo Top Coat",
     "brand": "F.U.N Lacquer",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver holographic flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Holographic",
+    "base": "32",
+    "offset": "-20"
   },
   {
     "id": "151",
     "name": "Au",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Real 23K gold flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "152",
@@ -1590,7 +1645,8 @@
     "colorFamily": "Pink",
     "color": "Deep magenta with a pink to orange shifting highlight and holo glitters",
     "numCoats": "3",
-    "collection": "Time Warp (2020)"
+    "collection": "Time Warp (2020)",
+    "offset": "25"
   },
   {
     "id": "157",
@@ -1600,7 +1656,8 @@
     "colorFamily": "Black",
     "color": "Black with a blue to purple shifting highlight and gold holo glitters",
     "numCoats": "3",
-    "collection": "Time Warp (2020)"
+    "collection": "Time Warp (2020)",
+    "offset": "25"
   },
   {
     "id": "158",
@@ -1610,7 +1667,8 @@
     "colorFamily": "Black",
     "color": "Black with a silver highlight and subtle blue shimmer",
     "numCoats": "3",
-    "collection": "Viewfinder (2020)"
+    "collection": "Viewfinder (2020)",
+    "offset": "25"
   },
   {
     "id": "159",
@@ -1682,37 +1740,47 @@
     "colorFamily": "Gold",
     "color": "Yellow-gold 'frosted metal' with scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Simply's Birthday (2021)"
+    "collection": "Simply's Birthday (2021)",
+    "description": "Yellow-gold with silver flakes and scattered holographic glitters"
   },
   {
     "id": "166",
     "name": "XX",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Multicoloured holographic glitter topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Holographic",
+    "base": "32",
+    "offset": "50"
   },
   {
     "id": "167",
     "name": "Diamond Top Coat",
     "brand": "Bow Polish",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver magnetic topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Magnetic",
+    "base": "32",
+    "offset": "10"
   },
   {
     "id": "168",
     "name": "Spot It: White",
     "brand": "Dance Legend",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "White",
+    "color": "Fluid white topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Specialty",
+    "base": "32",
+    "offset": "50"
   },
   {
     "id": "169",
@@ -1739,10 +1807,12 @@
     "name": "Knick Knack",
     "brand": "Bitzy",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink, white and iridescent confetti topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Confetti",
+    "base": "32"
   },
   {
     "id": "172",
@@ -2053,7 +2123,8 @@
     "colorFamily": "Pink",
     "color": "Berry jelly base with blue-violet shimmer and subtle holo glitters",
     "numCoats": "2",
-    "collection": "Cowboy (2021)"
+    "collection": "Cowboy (2021)",
+    "offset": "25"
   },
   {
     "id": "203",
@@ -2073,57 +2144,68 @@
     "colorFamily": "Yellow",
     "color": "Medium yellow to red",
     "numCoats": "2",
-    "collection": "Cowboy (2021)"
+    "collection": "Cowboy (2021)",
+    "offset": "45"
   },
   {
     "id": "205",
     "name": "Gold Flake Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Gold flake topper",
     "numCoats": "1",
-    "collection": "Tea Cremes (2021)"
+    "collection": "Tea Cremes (2021)",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "206",
     "name": "Celestial Lights",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Green",
+    "color": "Green iridescent shimmer topper",
     "numCoats": "1",
-    "collection": "Winter Shimmers (2022)"
+    "collection": "Winter Shimmers (2022)",
+    "subType": "Shimmer",
+    "base": "32"
   },
   {
     "id": "207",
     "name": "Twilight Shimmer",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Purple",
+    "color": "Purple iridescent shimmer topper",
     "numCoats": "1",
-    "collection": "Winter Shimmers (2022)"
+    "collection": "Winter Shimmers (2022)",
+    "subType": "Shimmer",
+    "base": "32"
   },
   {
     "id": "208",
     "name": "Polar Princess",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink iridescent shimmer topper",
     "numCoats": "1",
-    "collection": "Winter Shimmers (2022)"
+    "collection": "Winter Shimmers (2022)",
+    "subType": "Shimmer",
+    "base": "32"
   },
   {
     "id": "209",
     "name": "Glitter Glam",
     "brand": "Sally Hansen",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue iridescent bar glitter topper",
     "numCoats": "1",
-    "collection": "Xtreme Wear"
+    "collection": "Xtreme Wear",
+    "subType": "Glitter & Sparkle",
+    "base": "32"
   },
   {
     "id": "210",
@@ -2145,7 +2227,8 @@
     "color": "Medium toned purple",
     "numCoats": "2",
     "collection": "Kelli Marissa Series 4 (2021)",
-    "hex": "453F8C"
+    "hex": "453F8C",
+    "offset": "50"
   },
   {
     "id": "212",
@@ -2203,40 +2286,50 @@
     "name": "Star Cluster",
     "brand": "Starrily",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Iridescent flake, gold holographic and golden shimmer topper",
     "numCoats": "1",
-    "collection": "Kelli Marissa Series 4 (2021)"
+    "collection": "Kelli Marissa Series 4 (2021)",
+    "subType": "Glitter & Sparkle",
+    "base": "32"
   },
   {
     "id": "218",
     "name": "Callisto",
     "brand": "Starrily",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Purple",
+    "color": "Purple-to-blue multichrome flake topper",
     "numCoats": "1",
-    "collection": "Kelli Marissa Series 4 (2021)"
+    "collection": "Kelli Marissa Series 4 (2021)",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "219",
     "name": "Hits the Spot",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Rainbow",
+    "color": "Rainbow confetti and yellow star topper",
     "numCoats": "1",
-    "collection": "ORLY x Lisa Frank (2021)"
+    "collection": "ORLY x Lisa Frank (2021)",
+    "subType": "Confetti",
+    "base": "32",
+    "offset": "-20"
   },
   {
     "id": "220",
     "name": "Crush",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink and red heart confetti topper",
     "numCoats": "1",
-    "collection": "Valentine's Day (2022)"
+    "collection": "Valentine's Day (2022)",
+    "subType": "Confetti",
+    "base": "32",
+    "offset": "20"
   },
   {
     "id": "221",
@@ -2305,30 +2398,36 @@
     "name": "Kaleidoscope",
     "brand": "ILNP",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Purple",
+    "color": "Magenta colour-shifting chrome flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "228",
     "name": "Mayfield",
     "brand": "ILNP",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue colour-shifting chrome flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "229",
     "name": "Ferris Wheel",
     "brand": "ILNP",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Gold colour-shifting chrome flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "230",
@@ -2388,38 +2487,46 @@
     "colorFamily": "Grey",
     "color": "Neutral light grey to black with gold colour shifting flakes",
     "numCoats": "2",
-    "collection": "Conversion (2017)"
+    "collection": "Conversion (2017)",
+    "offset": "55"
   },
   {
     "id": "236",
     "name": "Thermal Top Coat: Black",
     "brand": "Bow Polish",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Black",
+    "color": "Black thermal with holographic flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Thermal",
+    "base": "22",
+    "offset": "58"
   },
   {
     "id": "237",
     "name": "Fast Dry Sun Top Coat",
     "brand": "Bow Polish",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink solar topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-sun"
+    "suffix": "-sun",
+    "subType": "Solar",
+    "base": "22"
   },
   {
     "id": "238",
     "name": "Lumière",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Gold holographic dust topper",
     "numCoats": "1",
-    "collection": "Daylight (2022)"
+    "collection": "Daylight (2022)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "239",
@@ -2529,7 +2636,8 @@
     "colorFamily": "Silver",
     "color": "Sterling silver 'frosted metal'",
     "numCoats": "3",
-    "collection": "Frosted Metals (2020)"
+    "collection": "Frosted Metals (2020)",
+    "description": "Sterling silver flakes"
   },
   {
     "id": "250",
@@ -2596,20 +2704,25 @@
     "name": "Once Upon a Time",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Rainbow",
+    "color": "Multi-shaped rainbow confetti topper",
     "numCoats": "1",
-    "collection": "Do Good (2022)"
+    "collection": "Do Good (2022)",
+    "subType": "Confetti",
+    "base": "32",
+    "offset": "-25"
   },
   {
     "id": "257",
     "name": "Reflective Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver reflective glitter topper",
     "numCoats": "1",
-    "collection": "3rd Anniversary: Gala (2022)"
+    "collection": "3rd Anniversary: Gala (2022)",
+    "subType": "Flash Reflective",
+    "base": "32"
   },
   {
     "id": "258",
@@ -2619,7 +2732,8 @@
     "colorFamily": "Black",
     "color": "Nearly-black 'frosted metal' with scattered holographic glitters",
     "numCoats": "2",
-    "collection": "3rd Anniversary: Gala (2022)"
+    "collection": "3rd Anniversary: Gala (2022)",
+    "description": "Nearly-black with silver flakes and scattered holographic glitters"
   },
   {
     "id": "259",
@@ -2700,7 +2814,8 @@
     "colorFamily": "Purple",
     "color": "Shimmery lilac tri-thermal that transitions to pink and purple",
     "numCoats": "3",
-    "collection": "Summer 2022"
+    "collection": "Summer 2022",
+    "offset": "50"
   },
   {
     "id": "267",
@@ -2850,7 +2965,8 @@
     "colorFamily": "Green",
     "color": "Emerald with a golden green highlight and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "The Planets (2022)"
+    "collection": "The Planets (2022)",
+    "offset": "15"
   },
   {
     "id": "282",
@@ -2899,20 +3015,24 @@
     "name": "Rose Quartz",
     "brand": "Starrily",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Rose gold flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "287",
     "name": "Spotted",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Black",
+    "color": "Black speckled topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Speckled",
+    "base": "22"
   },
   {
     "id": "288",
@@ -2944,7 +3064,8 @@
     "colorFamily": "Red",
     "color": "Bright red 'frosted metal' with scattered holographic glitters",
     "numCoats": "2",
-    "collection": "Simply's Birthday (2022)"
+    "collection": "Simply's Birthday (2022)",
+    "description": "Bright red with silver flakes and scattered holographic glitters"
   },
   {
     "id": "291",
@@ -2961,30 +3082,39 @@
     "name": "Spellbound",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Orange",
+    "color": "Orange, black and holographic confetti topper",
     "numCoats": "1",
-    "collection": "Witching Hour by Kelli Marissa (2022)"
+    "collection": "Witching Hour by Kelli Marissa (2022)",
+    "subType": "Confetti",
+    "base": "22",
+    "offset": "20"
   },
   {
     "id": "293",
     "name": "Wing It!",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Black",
+    "color": "Black bat and small hex glitter topper",
     "numCoats": "1",
-    "collection": "Witching Hour by Kelli Marissa (2022)"
+    "collection": "Witching Hour by Kelli Marissa (2022)",
+    "subType": "Glitter & Sparkle",
+    "base": "22",
+    "offset": "50"
   },
   {
     "id": "294",
     "name": "Wild Card",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Green",
+    "color": "Lime green, purple and black confetti topper",
     "numCoats": "1",
-    "collection": "Witching Hour by Kelli Marissa (2022)"
+    "collection": "Witching Hour by Kelli Marissa (2022)",
+    "subType": "Confetti",
+    "base": "22",
+    "offset": "-20"
   },
   {
     "id": "295",
@@ -3101,30 +3231,37 @@
     "name": "Deck the Halls",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Red",
+    "color": "Red and green confetti topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Confetti",
+    "base": "32"
   },
   {
     "id": "307",
     "name": "Silver Flake Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "308",
     "name": "Red Flake Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Red",
+    "color": "Red metallic flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32",
+    "offset": "-25"
   },
   {
     "id": "309",
@@ -3214,7 +3351,8 @@
     "colorFamily": "Black",
     "color": "Shimmery black jelly base; inspired by the James Webb Space Telescope",
     "numCoats": "2",
-    "collection": "ORLY x NASA (2023)"
+    "collection": "ORLY x NASA (2023)",
+    "description": "Shimmery black jelly base"
   },
   {
     "id": "318",
@@ -3224,17 +3362,22 @@
     "colorFamily": "Red",
     "color": "Dusky red with copper shimmer; inspired by the Martian landscape",
     "numCoats": "2",
-    "collection": "ORLY x NASA (2023)"
+    "collection": "ORLY x NASA (2023)",
+    "description": "Dusky red  with copper shimmer",
+    "offset": "50"
   },
   {
     "id": "319",
     "name": "Spirit of Peace",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
+    "colorFamily": "Gold",
     "color": "White and gold confetti; inspired by the moon landing",
     "numCoats": "1",
-    "collection": "ORLY x NASA (2023)"
+    "collection": "ORLY x NASA (2023)",
+    "description": "White and gold confetti topper",
+    "subType": "Confetti",
+    "base": "32"
   },
   {
     "id": "320",
@@ -3294,27 +3437,32 @@
     "colorFamily": "Purple",
     "color": "Iridescent sheer purple",
     "numCoats": "3",
-    "collection": "Xtreme Wear"
+    "collection": "Xtreme Wear",
+    "offset": "5"
   },
   {
     "id": "326",
     "name": "Set in Stones",
     "brand": "Essie",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver hex glitter topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Glitter & Sparkle",
+    "base": "32"
   },
   {
     "id": "327",
     "name": "Sea Glass",
     "brand": "Starrily",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Aqua metallic flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "328",
@@ -3324,7 +3472,8 @@
     "colorFamily": "Purple",
     "color": "Medium purple 'frosted metal' with scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Holo Royalty Debut (2023)"
+    "collection": "Holo Royalty Debut (2023)",
+    "description": "Medium purple with silver flakes and scattered holographic glitters"
   },
   {
     "id": "329",
@@ -3351,20 +3500,26 @@
     "name": "Eyegazer",
     "brand": "What's Up Nails",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver linear holographic magnetic topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Magnetic",
+    "base": "32",
+    "offset": "25"
   },
   {
     "id": "332",
     "name": "Rainbow Ice",
     "brand": "China Glaze",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Rainbow",
+    "color": "Rainbow confetti topper",
     "numCoats": "1",
-    "collection": "Dippin' Dots (2022)"
+    "collection": "Dippin' Dots (2022)",
+    "subType": "Confetti",
+    "base": "32",
+    "offset": "-25"
   },
   {
     "id": "333",
@@ -3534,7 +3689,8 @@
     "colorFamily": "Purple",
     "color": "Vibrant fuchsia shimmer",
     "numCoats": "2",
-    "collection": "ORLY x Kelli Marissa: Remix (2023)"
+    "collection": "ORLY x Kelli Marissa: Remix (2023)",
+    "offset": "50"
   },
   {
     "id": "350",
@@ -3544,47 +3700,60 @@
     "colorFamily": "Blue",
     "color": "Bright cyan shimmer",
     "numCoats": "2",
-    "collection": "ORLY x Kelli Marissa: Remix (2023)"
+    "collection": "ORLY x Kelli Marissa: Remix (2023)",
+    "offset": "25"
   },
   {
     "id": "351",
     "name": "Kelli's Constellation",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Black",
+    "color": "Black star and confetti topper",
     "numCoats": "1",
-    "collection": "ORLY x Kelli Marissa: Remix (2023)"
+    "collection": "ORLY x Kelli Marissa: Remix (2023)",
+    "subType": "Confetti",
+    "base": "22",
+    "offset": "17"
   },
   {
     "id": "352",
     "name": "Halogen Glow",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Yellow",
+    "color": "Yellow iridescent shimmer topper",
     "numCoats": "1",
-    "collection": "Fire & Ice (2023)"
+    "collection": "Fire & Ice (2023)",
+    "subType": "Shimmer",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "353",
     "name": "Freezer Burn",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue iridescent shimmer topper",
     "numCoats": "1",
-    "collection": "Fire & Ice (2023)"
+    "collection": "Fire & Ice (2023)",
+    "subType": "Shimmer",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "354",
     "name": "Scorched Earth",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Red",
+    "color": "Red iridescent shimmer topper",
     "numCoats": "1",
-    "collection": "Fire & Ice (2023)"
+    "collection": "Fire & Ice (2023)",
+    "subType": "Shimmer",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "355",
@@ -3594,7 +3763,9 @@
     "colorFamily": "Purple",
     "color": "Blurple 'shimmergraphic' with pink aurora shimmer",
     "numCoats": "3",
-    "collection": "Kelli Marissa: Vegas (2023)"
+    "collection": "Kelli Marissa: Vegas (2023)",
+    "offset": "50",
+    "description": "Blurple with pink aurora shimmer and holographic flakes"
   },
   {
     "id": "356",
@@ -3604,7 +3775,9 @@
     "colorFamily": "Green",
     "color": "Forest green 'shimmergraphic' with red aurora shimmer",
     "numCoats": "3",
-    "collection": "Kelli Marissa: Vegas (2023)"
+    "collection": "Kelli Marissa: Vegas (2023)",
+    "offset": "50",
+    "description": "Forest green with red aurora shimmer and holographic flakes"
   },
   {
     "id": "357",
@@ -3614,17 +3787,21 @@
     "colorFamily": "Pink",
     "color": "Berry tri-thermal that transitions to red and burgundy with glitters",
     "numCoats": "3",
-    "collection": "Gourmand (2023)"
+    "collection": "Gourmand (2023)",
+    "offset": "50"
   },
   {
     "id": "358",
     "name": "Fallen Flake Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Orange",
+    "color": "Copper multichrome flake topper",
     "numCoats": "1",
-    "collection": "Down To Earth (2023)"
+    "collection": "Down To Earth (2023)",
+    "subType": "Metallic Flakie",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "359",
@@ -3676,7 +3853,8 @@
     "colorFamily": "Black",
     "color": "Pearlescent black with blue micro-shimmer",
     "numCoats": "2",
-    "collection": "Holo Taco x Safiya (2023)"
+    "collection": "Holo Taco x Safiya (2023)",
+    "offset": "25"
   },
   {
     "id": "364",
@@ -3686,7 +3864,8 @@
     "colorFamily": "Grey",
     "color": "Grey jelly base with magenta-red shimmer and holographic glitters",
     "numCoats": "2",
-    "collection": "Holo Taco x Safiya (2023)"
+    "collection": "Holo Taco x Safiya (2023)",
+    "offset": "45"
   },
   {
     "id": "365",
@@ -3726,7 +3905,8 @@
     "colorFamily": "Purple",
     "color": "Lilac blush with iridescent shimmer ",
     "numCoats": "3",
-    "collection": ""
+    "collection": "",
+    "offset": "40"
   },
   {
     "id": "369",
@@ -3746,7 +3926,8 @@
     "colorFamily": "White",
     "color": "Iridescent white with green shimmer and scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Lost in a Folktale (2023)"
+    "collection": "Lost in a Folktale (2023)",
+    "offset": "10"
   },
   {
     "id": "371",
@@ -3787,7 +3968,8 @@
     "colorFamily": "Green",
     "color": "Sage green with copper duochrome shimmer",
     "numCoats": "2",
-    "collection": "Kelli's Haunted House (2023)"
+    "collection": "Kelli's Haunted House (2023)",
+    "offset": "45"
   },
   {
     "id": "375",
@@ -3797,7 +3979,8 @@
     "colorFamily": "Purple",
     "color": "Bright cool-toned purple with green duochrome shimmer",
     "numCoats": "2",
-    "collection": "Kelli's Haunted House (2023)"
+    "collection": "Kelli's Haunted House (2023)",
+    "offset": "25"
   },
   {
     "id": "376",
@@ -3807,7 +3990,8 @@
     "colorFamily": "Grey",
     "color": "Light grey with copper duochrome shimmer",
     "numCoats": "2",
-    "collection": "Kelli's Haunted House (2023)"
+    "collection": "Kelli's Haunted House (2023)",
+    "offset": "50"
   },
   {
     "id": "377",
@@ -3817,7 +4001,8 @@
     "colorFamily": "Green",
     "color": "Neon lime green with blue duochrome shimmer",
     "numCoats": "3",
-    "collection": "Kelli's Haunted House (2023)"
+    "collection": "Kelli's Haunted House (2023)",
+    "offset": "25"
   },
   {
     "id": "378",
@@ -3835,20 +4020,26 @@
     "name": "Moonlight Ritual",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Silver holographic moon and blue confetti topper",
     "numCoats": "1",
-    "collection": "Kelli's Haunted House (2023)"
+    "collection": "Kelli's Haunted House (2023)",
+    "subType": "Confetti",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "380",
     "name": "Gone Batty",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Gold confetti and black bat topper",
     "numCoats": "1",
-    "collection": "Kelli's Haunted House (2023)"
+    "collection": "Kelli's Haunted House (2023)",
+    "subType": "Confetti",
+    "base": "22",
+    "offset": "30"
   },
   {
     "id": "381",
@@ -3868,7 +4059,8 @@
     "colorFamily": "Grey",
     "color": "Grey-purple with purple shimmer and micro holographic glitter",
     "numCoats": "3",
-    "collection": "Goddess Complex (2023)"
+    "collection": "Goddess Complex (2023)",
+    "offset": "15"
   },
   {
     "id": "383",
@@ -3931,27 +4123,33 @@
     "colorFamily": "Pink",
     "color": "Cool toned pink 'shimmergraphic' with aqua shimmer",
     "numCoats": "3",
-    "collection": "Far Far Away (2023)"
+    "collection": "Far Far Away (2023)",
+    "offset": "20",
+    "description": "Cool toned pink with aqua shimmer and holographic flakes"
   },
   {
     "id": "389",
     "name": "Snow Angel",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "White",
+    "color": "White speckled topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Speckled",
+    "base": "32"
   },
   {
     "id": "390",
     "name": "Cracked Taco Shell",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Black",
+    "color": "Black crackle topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Specialty",
+    "base": "22"
   },
   {
     "id": "391",
@@ -4031,17 +4229,20 @@
     "colorFamily": "Pink",
     "color": "Pink-mauve jelly base with yellow shimmer and scattered holo glitters",
     "numCoats": "2",
-    "collection": "After Party (2023)"
+    "collection": "After Party (2023)",
+    "offset": "45"
   },
   {
     "id": "399",
     "name": "Disco Dust Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Rainbow",
+    "color": "Rainbow reflective glitter topper",
     "numCoats": "1",
-    "collection": "After Party (2023)"
+    "collection": "After Party (2023)",
+    "subType": "Flash Reflective",
+    "base": "32"
   },
   {
     "id": "400",
@@ -4071,7 +4272,8 @@
     "colorFamily": "Purple",
     "color": "Rich indigo with red-to-green shifting shimmer",
     "numCoats": "3",
-    "collection": "Trapped (2022)"
+    "collection": "Trapped (2022)",
+    "offset": "40"
   },
   {
     "id": "403",
@@ -4121,7 +4323,8 @@
     "colorFamily": "Green",
     "color": "Shimmering dark emerald green",
     "numCoats": "2",
-    "collection": "Hypnotic (2022)"
+    "collection": "Hypnotic (2022)",
+    "offset": "5"
   },
   {
     "id": "408",
@@ -4151,7 +4354,8 @@
     "colorFamily": "Gold",
     "color": "Earthly olive with golden undertones and micro-flakes",
     "numCoats": "2",
-    "collection": "Metallic Dreams (2022)"
+    "collection": "Metallic Dreams (2022)",
+    "offset": "50"
   },
   {
     "id": "411",
@@ -4181,7 +4385,8 @@
     "colorFamily": "Green",
     "color": "Bright green 'frosted metal' with scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Declassified Tacos: 001 (2023)"
+    "collection": "Declassified Tacos: 001 (2023)",
+    "description": "Medium green with silver flakes and scattered holographic glitters"
   },
   {
     "id": "414",
@@ -4201,7 +4406,8 @@
     "colorFamily": "Green",
     "color": "Lime tri-thermal that shifts to fuchsia and dark purple with gold flakes",
     "numCoats": "3",
-    "collection": "Summer 2020"
+    "collection": "Summer 2020",
+    "offset": "50"
   },
   {
     "id": "416",
@@ -4211,7 +4417,8 @@
     "colorFamily": "Red",
     "color": "White-grey to red with silver and red reflective glitters",
     "numCoats": "3",
-    "collection": "Fall 2021"
+    "collection": "Fall 2021",
+    "offset": "50"
   },
   {
     "id": "417",
@@ -4221,7 +4428,8 @@
     "colorFamily": "White",
     "color": "Sheer pearly white",
     "numCoats": "3",
-    "collection": ""
+    "collection": "",
+    "offset": "5"
   },
   {
     "id": "418",
@@ -4231,7 +4439,8 @@
     "colorFamily": "Gold",
     "color": "Champagne linear holographic with a yellow-gold highlight",
     "numCoats": "2",
-    "collection": "Magnetic (2021)"
+    "collection": "Magnetic (2021)",
+    "offset": "20"
   },
   {
     "id": "419",
@@ -4261,7 +4470,8 @@
     "colorFamily": "Red",
     "color": "Burnt red jelly base with orange shimmer and holographic flakes",
     "numCoats": "2",
-    "collection": "I Need Space (2024)"
+    "collection": "I Need Space (2024)",
+    "offset": "50"
   },
   {
     "id": "422",
@@ -4381,7 +4591,8 @@
     "colorFamily": "Green",
     "color": "Cool emerald green to navy blue with silver reflective glitters",
     "numCoats": "3",
-    "collection": "Flash (2021)"
+    "collection": "Flash (2021)",
+    "offset": "50"
   },
   {
     "id": "434",
@@ -4392,7 +4603,8 @@
     "color": "Light beige to grey thermal with red speckles; pink to purple in the sun",
     "numCoats": "2",
     "collection": "Summer 2017",
-    "suffix": "-sun"
+    "suffix": "-sun",
+    "offset": "50"
   },
   {
     "id": "435",
@@ -4403,7 +4615,8 @@
     "color": "Turquoise to teal with holographic flakies; purple to navy in the sun",
     "numCoats": "2",
     "collection": "Conversion (2016)",
-    "suffix": "-sun"
+    "suffix": "-sun",
+    "offset": "50"
   },
   {
     "id": "436",
@@ -4414,7 +4627,8 @@
     "color": "Pale peach to orange with holographic glitters; fuchsia to red in the sun",
     "numCoats": "3",
     "collection": "Conversion (2016)",
-    "suffix": "-sun"
+    "suffix": "-sun",
+    "offset": "50"
   },
   {
     "id": "437",
@@ -4444,7 +4658,8 @@
     "colorFamily": "Orange",
     "color": "Pearlescent peach base with strong blue shimmer and blue flakies",
     "numCoats": "2",
-    "collection": "Pi Day (2024)"
+    "collection": "Pi Day (2024)",
+    "offset": "25"
   },
   {
     "id": "440",
@@ -4494,7 +4709,8 @@
     "colorFamily": "Blue",
     "color": "Pearlescent blue-grey with copper shimmer",
     "numCoats": "3",
-    "collection": "Rebel (2016)"
+    "collection": "Rebel (2016)",
+    "offset": "10"
   },
   {
     "id": "445",
@@ -4514,7 +4730,8 @@
     "colorFamily": "Yellow",
     "color": "Bright yellow with red shimmer and scattered holographic glitters",
     "numCoats": "3",
-    "collection": "Surfer's Crush (2023)"
+    "collection": "Surfer's Crush (2023)",
+    "offset": "50"
   },
   {
     "id": "447",
@@ -4524,7 +4741,9 @@
     "colorFamily": "Red",
     "color": "Bright cherry red 'shimmergraphic' with gold shimmer",
     "numCoats": "2",
-    "collection": "Do Good (2024)"
+    "collection": "Do Good (2024)",
+    "offset": "50",
+    "description": "Bright cherry red with gold shimmer and holographic flakes"
   },
   {
     "id": "448",
@@ -4534,7 +4753,9 @@
     "colorFamily": "Blue",
     "color": "Dusty periwinkle 'shimmergraphic' with purple shimmer",
     "numCoats": "3",
-    "collection": "Twisted Tea Party (2024)"
+    "collection": "Twisted Tea Party (2024)",
+    "offset": "50",
+    "description": "Dusty periwinkle with purple shimmer and holographic flakes"
   },
   {
     "id": "449",
@@ -4724,7 +4945,8 @@
     "colorFamily": "Green",
     "color": "Chartreuse to turquoise with green shimmer and holographic glitters",
     "numCoats": "3",
-    "collection": "5th Anniv: Mixed Emotions (2024)"
+    "collection": "5th Anniv: Mixed Emotions (2024)",
+    "offset": "52"
   },
   {
     "id": "468",
@@ -4734,7 +4956,8 @@
     "colorFamily": "Pink",
     "color": "Pale to magenta pink with iridescent flakies and holographic glitters",
     "numCoats": "2",
-    "collection": "5th Anniv: Mixed Emotions (2024)"
+    "collection": "5th Anniv: Mixed Emotions (2024)",
+    "offset": "55"
   },
   {
     "id": "469",
@@ -4744,7 +4967,8 @@
     "colorFamily": "Blue",
     "color": "Deep muted navy 'frosted metal'",
     "numCoats": "2",
-    "collection": "Dark Academia (2024)"
+    "collection": "Dark Academia (2024)",
+    "description": "Deep muted navy with silver flakes"
   },
   {
     "id": "470",
@@ -4754,7 +4978,8 @@
     "colorFamily": "Grey",
     "color": "Greige jelly base with bronze shimmer and scattered holographic glitters",
     "numCoats": "2",
-    "collection": "Dark Academia (2024)"
+    "collection": "Dark Academia (2024)",
+    "offset": "50"
   },
   {
     "id": "471",
@@ -4774,7 +4999,8 @@
     "colorFamily": "Green",
     "color": "Peridot with yellow-green shifting shimmer and green reflective glitters",
     "numCoats": "2",
-    "collection": "Birthstone (2024)"
+    "collection": "Birthstone (2024)",
+    "offset": "40"
   },
   {
     "id": "473",
@@ -4784,7 +5010,8 @@
     "colorFamily": "Pink",
     "color": "Hot pink 'frosted metal' with iridescent flakes and scattered holo glitters",
     "numCoats": "2",
-    "collection": "Birthstone (2024)"
+    "collection": "Birthstone (2024)",
+    "description": "Hot pink with silver and iridescent flakes, and scattered holographic glitters"
   },
   {
     "id": "474",
@@ -4794,7 +5021,8 @@
     "colorFamily": "Blue",
     "color": "Beige-pink to navy blue with micro holographic glitters",
     "numCoats": "2",
-    "collection": "Songs of Sirens (2024)"
+    "collection": "Songs of Sirens (2024)",
+    "offset": "45"
   },
   {
     "id": "475",
@@ -4804,7 +5032,8 @@
     "colorFamily": "Red",
     "color": "Dark burgundy with a green-to-yellow shifting highlight",
     "numCoats": "3",
-    "collection": "Pandora Unboxed (2024)"
+    "collection": "Pandora Unboxed (2024)",
+    "offset": "5"
   },
   {
     "id": "476",
@@ -4821,10 +5050,12 @@
     "name": "Au Blanc",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Real 23K white-gold flake topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Metallic Flakie",
+    "base": "32"
   },
   {
     "id": "478",
@@ -4834,7 +5065,8 @@
     "colorFamily": "Blue",
     "color": "Sky-blue base with pink shifting shimmer and blue reflective glitters",
     "numCoats": "2",
-    "collection": "Northern Exposure (2022)"
+    "collection": "Northern Exposure (2022)",
+    "offset": "40"
   },
   {
     "id": "479",
@@ -4864,7 +5096,8 @@
     "colorFamily": "Green",
     "color": "Lively green holographic with orange shifting shimmer and a silver highlight",
     "numCoats": "2",
-    "collection": "Electric Summer (2024)"
+    "collection": "Electric Summer (2024)",
+    "offset": "15"
   },
   {
     "id": "482",
@@ -4913,10 +5146,13 @@
     "name": "Garden Party Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink iridescent and pearly-white flower topper",
     "numCoats": "1",
-    "collection": "Cottagecore (2025)"
+    "collection": "Cottagecore (2025)",
+    "subType": "Glitter & Sparkle",
+    "base": "22",
+    "offset": "-15"
   },
   {
     "id": "487",
@@ -4926,7 +5162,8 @@
     "colorFamily": "Grey",
     "color": "Light grey to black with a silver magnetic highlight",
     "numCoats": "2",
-    "collection": "Join the Dark Side (2024)"
+    "collection": "Join the Dark Side (2024)",
+    "offset": "55"
   },
   {
     "id": "488",
@@ -5017,7 +5254,8 @@
     "colorFamily": "Blue",
     "color": "Light blue shimmer with holo glitters, iridescent flakes, and a silver highlight",
     "numCoats": "2",
-    "collection": "Baroquen (2025)"
+    "collection": "Baroquen (2025)",
+    "offset": "35"
   },
   {
     "id": "497",
@@ -5057,7 +5295,8 @@
     "colorFamily": "Purple",
     "color": "Purple-to-blue shifting base with gold-to-green multichrome shimmer",
     "numCoats": "3",
-    "collection": "In Good Spirits (2021)"
+    "collection": "In Good Spirits (2021)",
+    "offset": "50"
   },
   {
     "id": "501",
@@ -5067,7 +5306,8 @@
     "colorFamily": "Green",
     "color": "Green-to-blue shifting base with pink-to-gold multichrome shimmer",
     "numCoats": "3",
-    "collection": "It's Fall Good (2023)"
+    "collection": "It's Fall Good (2023)",
+    "offset": "40"
   },
   {
     "id": "502",
@@ -5188,7 +5428,8 @@
     "colorFamily": "Purple",
     "color": "Royal purple jelly base with red-orange shimmer",
     "numCoats": "3",
-    "collection": "6th Anniversary: Bon Voyage (2025)"
+    "collection": "6th Anniversary: Bon Voyage (2025)",
+    "offset": "50"
   },
   {
     "id": "514",
@@ -5239,7 +5480,8 @@
     "colorFamily": "Blue",
     "color": "Dark muted navy jelly base with yellow iridescent shimmer and blue flakes",
     "numCoats": "2",
-    "collection": "Camping (2025)"
+    "collection": "Camping (2025)",
+    "offset": "40"
   },
   {
     "id": "519",
@@ -5249,17 +5491,21 @@
     "colorFamily": "Gold",
     "color": "Pale gold 'crystal jelly' with iridescent shimmer",
     "numCoats": "2",
-    "collection": "Camping (2025)"
+    "collection": "Camping (2025)",
+    "offset": "45"
   },
   {
     "id": "520",
     "name": "Shooting Star Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Silver holographic star topper",
     "numCoats": "1",
-    "collection": "Camping (2025)"
+    "collection": "Camping (2025)",
+    "subType": "Glitter & Sparkle",
+    "base": "22",
+    "offset": "-20"
   },
   {
     "id": "521",
@@ -5310,7 +5556,9 @@
     "colorFamily": "Green",
     "color": "Teal 'shimmergraphic' with blue shimmer and flash reflective glitters",
     "numCoats": "2",
-    "collection": "Creator Series 1: EvilTwinNails (2025)"
+    "collection": "Creator Series 1: EvilTwinNails (2025)",
+    "offset": "45",
+    "description": "Teal with blue shimmer, holographic flakes, and flash reflective glitters"
   },
   {
     "id": "526",
@@ -5320,7 +5568,8 @@
     "colorFamily": "Green",
     "color": "Deep teal jelly base with a red highlight and silver reflective glitters",
     "numCoats": "3",
-    "collection": "Dream Polish Collaboration (2025)"
+    "collection": "Dream Polish Collaboration (2025)",
+    "offset": "25"
   },
   {
     "id": "527",
@@ -5330,7 +5579,9 @@
     "colorFamily": "Red",
     "color": "Burgundy 'shimmergraphic' with green shifting shimmer",
     "numCoats": "3",
-    "collection": "Destiny (2025)"
+    "collection": "Destiny (2025)",
+    "offset": "45",
+    "description": "Burgundy with green shifting shimmer and holographic flakes"
   },
   {
     "id": "528",
@@ -5340,7 +5591,9 @@
     "colorFamily": "Purple",
     "color": "Dusky purple 'shimmergraphic' with gold shifting shimmer",
     "numCoats": "3",
-    "collection": "Destiny (2025)"
+    "collection": "Destiny (2025)",
+    "offset": "45",
+    "description": "Dusky purple with gold shifting shimmer and holographic flakes"
   },
   {
     "id": "529",
@@ -5350,7 +5603,9 @@
     "colorFamily": "White",
     "color": "Sheer white 'shimmergraphic' with pink shifting shimmer",
     "numCoats": "3",
-    "collection": "Destiny (2025)"
+    "collection": "Destiny (2025)",
+    "offset": "50",
+    "description": "Sheer white with pink shifting shimmer and holographic flakes"
   },
   {
     "id": "530",
@@ -5380,7 +5635,8 @@
     "colorFamily": "Purple",
     "color": "Purple multichrome base with a lime green highlight",
     "numCoats": "2",
-    "collection": "Out of this World (2025)"
+    "collection": "Out of this World (2025)",
+    "offset": "25"
   },
   {
     "id": "533",
@@ -5454,7 +5710,8 @@
     "colorFamily": "Green",
     "color": "Teal jelly base with pink shifting shimmer and holographic flakes",
     "numCoats": "2",
-    "collection": "Alchemist's Vault (2023)"
+    "collection": "Alchemist's Vault (2023)",
+    "offset": "40"
   },
   {
     "id": "540",
@@ -5578,113 +5835,140 @@
     "colorFamily": "Green",
     "color": "Olive with a green-gold highlight",
     "numCoats": "Polyjuice Potion",
-    "collection": "ORLY x Harry Potter (2025)"
+    "collection": "ORLY x Harry Potter (2025)",
+    "offset": "25"
   },
   {
     "id": "552",
     "name": "Glow Up",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Green",
+    "color": "Green glow-in-the-dark topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-dark"
+    "suffix": "-dark",
+    "subType": "Glow in the Dark",
+    "base": "22"
   },
   {
     "id": "553",
     "name": "Glow For It",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Aqua gkow-in-the-dark topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-dark"
+    "suffix": "-dark",
+    "subType": "Glow in the Dark",
+    "base": "22"
   },
   {
     "id": "554",
     "name": "Glow with the Flow",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue glow-in-the-dark topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-dark"
+    "suffix": "-dark",
+    "subType": "Glow in the Dark",
+    "base": "22"
   },
   {
     "id": "555",
     "name": "Talk to the Hand",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Orange",
+    "color": "Orange glow-in-the-dark confetti topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-dark"
+    "suffix": "-dark",
+    "subType": "Glow in the Dark",
+    "base": "22",
+    "offset": "40"
   },
   {
     "id": "556",
-    "name": "Blue  Light Special",
+    "name": "Blue Light Special",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Blue",
+    "color": "Blue glow-in-the-dark confetti topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-dark"
+    "suffix": "-dark",
+    "subType": "Glow in the Dark",
+    "base": "22",
+    "offset": "30"
   },
   {
     "id": "557",
     "name": "All That",
     "brand": "ORLY",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Pink glow-in-the-dark confetti topper",
     "numCoats": "1",
     "collection": "",
-    "suffix": "-dark"
+    "suffix": "-dark",
+    "subType": "Glow in the Dark",
+    "base": "22",
+    "offset": "40"
   },
   {
     "id": "558",
     "name": "Songbird",
     "brand": "Cirque Colors",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Rainbow",
+    "color": "Rainbow magentic topper",
     "numCoats": "1",
-    "collection": ""
+    "collection": "",
+    "subType": "Magnetic",
+    "base": "32",
+    "offset": "20"
   },
   {
     "id": "559",
     "name": "Gold Scattered Holo Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Gold scattered holographic topper",
     "numCoats": "1",
-    "collection": "Mini Advent Calendar (2025)"
+    "collection": "Mini Advent Calendar (2025)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "560",
     "name": "Wreath Havoc Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Green",
+    "color": "Green multichrome flake topper",
     "numCoats": "1",
-    "collection": "Mini Advent Calendar (2025)"
+    "collection": "Mini Advent Calendar (2025)",
+    "subType": "Metallic Flakie",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "561",
     "name": "Diamond Dasher Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Silver",
+    "color": "Multi-shaped silver holographic topper",
     "numCoats": "1",
-    "collection": "Mini Advent Calendar (2025)"
+    "collection": "Mini Advent Calendar (2025)",
+    "subType": "Holographic",
+    "base": "22",
+    "offset": "40"
   },
   {
     "id": "562",
@@ -5704,7 +5988,8 @@
     "colorFamily": "Red",
     "color": "Deep cranberry with scattered holographic glitters",
     "numCoats": "2",
-    "collection": "Mini Advent Calendar (2025)"
+    "collection": "Mini Advent Calendar (2025)",
+    "offset": "50"
   },
   {
     "id": "564",
@@ -5714,7 +5999,8 @@
     "colorFamily": "Blue",
     "color": "Pale blue 'frosted metal' with scattered holographic glitters",
     "numCoats": "2",
-    "collection": "Mini Advent Calendar (2025)"
+    "collection": "Mini Advent Calendar (2025)",
+    "description": "Pale blue with silver flakes and scattered holographic glitters"
   },
   {
     "id": "565",
@@ -5765,7 +6051,8 @@
     "colorFamily": "Black",
     "color": "Holographic black with a pink-to-yellow shifting highlight",
     "numCoats": "2",
-    "collection": "Spacetime Slicks (2023)"
+    "collection": "Spacetime Slicks (2023)",
+    "offset": "35"
   },
   {
     "id": "570",
@@ -5805,7 +6092,8 @@
     "colorFamily": "Brown",
     "color": "Mauve-brown jelly base with cyan micro-shimmer and scattered holo",
     "numCoats": "3",
-    "collection": "Declassified Tacos: 003 (2025)"
+    "collection": "Declassified Tacos: 003 (2025)",
+    "offset": "50"
   },
   {
     "id": "574",
@@ -5855,7 +6143,8 @@
     "colorFamily": "Black",
     "color": "Black with a silver highlight and multicoloured shimmer",
     "numCoats": "2",
-    "collection": "Twisted (2025)"
+    "collection": "Twisted (2025)",
+    "offset": "15"
   },
   {
     "id": "579",
@@ -5865,7 +6154,8 @@
     "colorFamily": "Pink",
     "color": "Dainty pink holographic jelly with bright green-to-blue shimmer",
     "numCoats": "3",
-    "collection": "Fairy Forest (2023)"
+    "collection": "Fairy Forest (2023)",
+    "offset": "35"
   },
   {
     "id": "580",
@@ -5875,7 +6165,8 @@
     "colorFamily": "Purple",
     "color": "Violet holographic jelly with intense orange shimmer",
     "numCoats": "3",
-    "collection": "Fairy Forest (2023)"
+    "collection": "Fairy Forest (2023)",
+    "offset": "50"
   },
   {
     "id": "581",
@@ -5885,7 +6176,8 @@
     "colorFamily": "Pink",
     "color": "Soft pink holographic jelly with radiant blue shimmer",
     "numCoats": "3",
-    "collection": "Wildflowers (2024)"
+    "collection": "Wildflowers (2024)",
+    "offset": "50"
   },
   {
     "id": "582",
@@ -5895,7 +6187,8 @@
     "colorFamily": "Blue",
     "color": "Sky-blue holographic jelly with vibrant orange-to-green shimmer",
     "numCoats": "3",
-    "collection": "Wildflowers (2024)"
+    "collection": "Wildflowers (2024)",
+    "offset": "50"
   },
   {
     "id": "583",
@@ -5905,7 +6198,8 @@
     "colorFamily": "Pink",
     "color": "Vivid magenta shimmer that shifts to orange in extreme angles",
     "numCoats": "2",
-    "collection": "Wildflowers (2024)"
+    "collection": "Wildflowers (2024)",
+    "offset": "50"
   },
   {
     "id": "584",
@@ -5915,7 +6209,8 @@
     "colorFamily": "Orange",
     "color": "Intense Jack-O’-Lantern orange shimmer with additional fiery flecks",
     "numCoats": "2",
-    "collection": "Fright Night (2023)"
+    "collection": "Fright Night (2023)",
+    "offset": "45"
   },
   {
     "id": "585",
@@ -5925,7 +6220,8 @@
     "colorFamily": "Grey",
     "color": "Deep grey-blue jelly base with iridescent blue micro-shimmer",
     "numCoats": "2",
-    "collection": "Underglow (2024)"
+    "collection": "Underglow (2024)",
+    "offset": "25"
   },
   {
     "id": "586",
@@ -5945,17 +6241,21 @@
     "colorFamily": "Pink",
     "color": "Raspberry pink with a light pink highlight and scattered holo",
     "numCoats": "2",
-    "collection": "Magnetic Attraction (2026)"
+    "collection": "Magnetic Attraction (2026)",
+    "offset": "45"
   },
   {
     "id": "588",
     "name": "Sweetheart Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Pink",
+    "color": "Rose gold holographic heart topper",
     "numCoats": "1",
-    "collection": "Magnetic Attraction (2026)"
+    "collection": "Magnetic Attraction (2026)",
+    "subType": "Glitter & Sparkle",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "589",
@@ -5982,10 +6282,13 @@
     "name": "Purple Flake Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Purple",
+    "color": "Purple metallic flake topper",
     "numCoats": "1",
-    "collection": "Garden Variety (2026)"
+    "collection": "Garden Variety (2026)",
+    "subType": "Metallic Flakie",
+    "base": "32",
+    "offset": "40"
   },
   {
     "id": "592",
@@ -6006,7 +6309,8 @@
     "colorFamily": "Pink",
     "color": "Orchid pink with gold-to-green shimmer and holographic sparkle",
     "numCoats": "2",
-    "collection": "Euphoric (2026)"
+    "collection": "Euphoric (2026)",
+    "offset": "45"
   },
   {
     "id": "594",
@@ -6016,7 +6320,8 @@
     "colorFamily": "Pink",
     "color": "Saturated magenta holographic jelly with luminous blue shimmer",
     "numCoats": "2",
-    "collection": "Euphoric (2026)"
+    "collection": "Euphoric (2026)",
+    "offset": "50"
   },
   {
     "id": "595",
@@ -6046,7 +6351,9 @@
     "colorFamily": "Green",
     "color": "Pale gold-green shimmer with aqua and holo micro-flakes (Millais 1852)",
     "numCoats": "3",
-    "collection": "Famous Paintings: Love & Loss (2026)"
+    "collection": "Famous Paintings: Love & Loss (2026)",
+    "description": "Pale gold-green shimmer with aqua and holo micro-flakes",
+    "offset": "50"
   },
   {
     "id": "598",
@@ -6056,7 +6363,8 @@
     "colorFamily": "Gold",
     "color": "Antique golden shimmer with black, gold and white flakes (Klimt 1908)",
     "numCoats": "2",
-    "collection": "Famous Paintings: Love & Loss (2026)"
+    "collection": "Famous Paintings: Love & Loss (2026)",
+    "description": "Antique golden shimmer with black, gold and white flakes"
   },
   {
     "id": "599",
@@ -6143,20 +6451,25 @@
     "name": "Suit Yourself Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Red",
+    "color": "Red and black metallic card-suit topper",
     "numCoats": "1",
-    "collection": "7th Anniversary: Jackpot (2026)"
+    "collection": "7th Anniversary: Jackpot (2026)",
+    "subType": "Glitter & Sparkle",
+    "base": "22",
+    "offset": "15"
   },
   {
     "id": "608",
     "name": "Winning Streak Taco",
     "brand": "Holo Taco",
     "type": "Topper",
-    "colorFamily": "",
-    "color": "",
+    "colorFamily": "Gold",
+    "color": "Multi-shaped gold holographic topper",
     "numCoats": "1",
-    "collection": "7th Anniversary: Jackpot (2026)"
+    "collection": "7th Anniversary: Jackpot (2026)",
+    "subType": "Holographic",
+    "base": "32"
   },
   {
     "id": "609",
@@ -6166,7 +6479,8 @@
     "colorFamily": "Brown",
     "color": "Warm syrup brown jelly with gold iridescent and reflective shimmer",
     "numCoats": "3",
-    "collection": "Spice Rack (2026)"
+    "collection": "Spice Rack (2026)",
+    "offset": "45"
   },
   {
     "id": "610",
@@ -6226,7 +6540,8 @@
     "colorFamily": "Purple",
     "color": "Blackened plum with cyan-green micro-shimmer and scattered holo",
     "numCoats": "2",
-    "collection": "Holo Taco x Safiya Volume II (2026)"
+    "collection": "Holo Taco x Safiya Volume II (2026)",
+    "offset": "50"
   },
   {
     "id": "616",
@@ -6236,7 +6551,8 @@
     "colorFamily": "Purple",
     "color": "Grungy deep mauve jelly with blue micro-shimmer",
     "numCoats": "3",
-    "collection": "Holo Taco x Safiya Volume II (2026)"
+    "collection": "Holo Taco x Safiya Volume II (2026)",
+    "offset": "40"
   },
   {
     "id": "617",
@@ -6246,7 +6562,8 @@
     "colorFamily": "Green",
     "color": "Multichrome metallic flakes that shifts between green, gold, orange and red",
     "numCoats": "2",
-    "collection": "Brainrot (2026)"
+    "collection": "Brainrot (2026)",
+    "offset": "45"
   },
   {
     "id": "618",
