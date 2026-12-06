@@ -6574,5 +6574,25 @@
     "color": "Multi-coloured matte micro-glitter",
     "numCoats": "3",
     "collection": "Brainrot (2026)"
+  },
+  {
+    "id": "619",
+    "name": "Miracles Happen",
+    "brand": "Holo Taco",
+    "type": "Holographic Glitter",
+    "colorFamily": "White",
+    "color": "White jelly base with additional iridescent rainbow glitters",
+    "numCoats": "3",
+    "collection": "Holoday Glitters (2026)"
+  },
+  {
+    "id": "620",
+    "name": "Tinsel Time",
+    "brand": "Holo Taco",
+    "type": "Holographic Glitter",
+    "colorFamily": "Silver",
+    "color": "Multicoloured holographic glitters in a clear base",
+    "numCoats": "3",
+    "collection": "Holoday Glitters (2026)"
   }
 ]
