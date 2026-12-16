@@ -50,7 +50,7 @@ const rawThumbs = import.meta.glob(
   {
     eager: true,
     import: 'default',
-    query: { w: '600', format: 'webp', quality: '80' },
+    query: { w: '1000', format: 'webp', quality: '80' },
   }
 )
 
@@ -93,7 +93,7 @@ export default {
 <style scoped>
 .polish {
   content-visibility: auto;
-  contain-intrinsic-size: auto 120px;
+  contain-intrinsic-size: auto 150px;
 }
 
 .circle {

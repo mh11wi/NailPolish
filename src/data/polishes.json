@@ -3341,7 +3341,8 @@
     "colorFamily": "Gold",
     "color": "Deep warm gold; inspired by the golden record on board the Voyager",
     "numCoats": "2",
-    "collection": "ORLY x NASA (2023)"
+    "collection": "ORLY x NASA (2023)",
+    "description": "Deep warm gold"
   },
   {
     "id": "317",
@@ -5615,7 +5616,8 @@
     "colorFamily": "Purple",
     "color": "Deep violet 'spotlight shimmer' with a gold to green shift",
     "numCoats": "2",
-    "collection": "Apothescary (2025)"
+    "collection": "Apothescary (2025)",
+    "description": "Deep violet with gold shifting shimmer and reflective glitter"
   },
   {
     "id": "531",
@@ -5625,7 +5627,8 @@
     "colorFamily": "Purple",
     "color": "Smoky purple 'spotlight shimmer' with a violet to pink shift",
     "numCoats": "2",
-    "collection": "Apothescary (2025)"
+    "collection": "Apothescary (2025)",
+    "description": "Smoky purple with violet shifting shimmer and reflective glitter"
   },
   {
     "id": "532",
