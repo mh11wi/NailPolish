@@ -27,7 +27,8 @@
     "execa": "^6.1.0",
     "popper.js": "^1.16.1",
     "sass": "^1.93.2",
-    "vite": "^6.0.6"
+    "vite": "^6.0.6",
+    "vite-imagetools": "^9.0.3"
   },
   "eslintConfig": {
     "root": true,

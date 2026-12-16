@@ -1,5 +1,6 @@
 import { defineConfig, loadEnv } from 'vite';
 import vue from '@vitejs/plugin-vue';
+import { imagetools } from 'vite-imagetools';
 import { fileURLToPath, URL } from 'node:url';
 
 // https://vitejs.dev/config/
@@ -9,6 +10,7 @@ export default defineConfig(({ command, mode }) => {
 	return {
 		base: "https://mh11wi.github.io/NailPolish/",
     build: {
+      assetsInlineLimit: 0,
       rollupOptions: {
         input: {
           main: 'index.html',
@@ -16,15 +18,18 @@ export default defineConfig(({ command, mode }) => {
         }
       }
     },
-		plugins: [vue({
-			template: {
-				compilerOptions: {
-					compatConfig: {
-						MODE: 3
-					}
-				}
-			}
-		})],
+		plugins: [
+      vue({
+        template: {
+          compilerOptions: {
+            compatConfig: {
+              MODE: 3
+            }
+          }
+        }
+      }),
+      command === 'build' ? imagetools() : null,
+    ],
 		resolve: {
 			alias: {
 				'@': fileURLToPath(new URL('./src', import.meta.url)),

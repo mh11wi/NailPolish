@@ -1,17 +1,19 @@
 <template>
   <div class="polish text-center">
     <div :id="'tooltip-target-' + polish.id" class="circle mx-2">
-      <img-comparison-slider v-if="polish.suffix && polish.suffix != '-magnet'" class="w-100">
-        <b-img 
+      <img-comparison-slider v-if="showSlider" class="w-100">
+        <b-img-lazy 
           slot="before" 
+          ref="state1"
           :src="getImage(polish, polish.suffix)" 
           :alt="polish.id + ' state one'" 
           :blank-color="placeholderColor"
           @error="handleImageError" 
           fluidGrow
         />
-        <b-img 
-          slot="after" 
+        <b-img-lazy 
+          slot="after"
+          ref="state2"
           :src="getImage(polish)" 
           :alt="polish.id + ' state two'" 
           :blank-color="placeholderColor"
@@ -24,12 +26,12 @@
           :class="['sliderHandle', getIcon(polish.suffix) == 'moon' ? 'ml-1' : '']" 
         />
       </img-comparison-slider>
-      <b-img
+      <b-img-lazy
         v-else
+        ref="state1"
         :src="getImage(polish)" 
         :alt="polish.id" 
         :blank-color="placeholderColor"
-        @error="handleImageError"
         fluidGrow
       />
     </div>
@@ -43,16 +45,45 @@
 </template>
 
 <script>
+const rawThumbs = import.meta.glob(
+  '../assets/images/polishes/**/*.{jpg,jpeg,png,webp,heic}',
+  {
+    eager: true,
+    import: 'default',
+    query: { w: '400', format: 'webp', quality: '80' },
+  }
+)
+
+const thumbMap = Object.fromEntries(
+  Object.entries(rawThumbs).map(([path, url]) => {
+    const cleanKey = path
+      .replace(/^.*\/polishes\//, '')
+      .replace(/\.[^/.]+$/, '')
+    return [cleanKey, url]
+  })
+)
+
 export default {
   name: 'EmbedPolish',
   props: [
     'polish'
   ],
+  data: function() {
+    return {
+      showSlider: this.polish.suffix && this.polish.suffix != '-magnet'
+    }
+  },
+  mounted: function() {
+    this.$refs.state1.$el.onerror = this.handleImageError;
+    if (this.showSlider) {
+      this.$refs.state2.$el.onerror = this.handleImageError;
+    }
+  },
   methods: {
     getImage(polish, suffix = '') {
       const polishId = polish.type == 'Topper' ? polish.base : polish.id;
       const finishId = polish.type == 'Topper' ? polish.id : import.meta.env.VITE_GLOSSY;
-      return new URL(`../assets/images/polishes/${polishId}/${finishId}${suffix}${import.meta.env.VITE_EXTENSION}`, import.meta.url).href;
+      return thumbMap[`${polishId}/${finishId}${suffix}`] || '';
     }
   } 
 }
@@ -60,6 +91,11 @@ export default {
 
 <!-- Add "scoped" attribute to limit CSS to this component only -->
 <style scoped>
+.polish {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
+}
+
 .circle {
   width: auto; 
   aspect-ratio: 1 / 1;
