@@ -6597,5 +6597,27 @@
     "color": "Multicoloured holographic glitters in a clear base",
     "numCoats": "3",
     "collection": "Holoday Glitters (2026)"
+  },
+  {
+    "id": "621",
+    "name": "Waveform",
+    "brand": "Holo Taco",
+    "type": "Magnetic",
+    "colorFamily": "Blue",
+    "color": "Cobalt blue base with blue shimmer and a green highlight",
+    "numCoats": "3",
+    "collection": "Incandescent Magnetics (2026)",
+    "offset": "30"
+  },
+  {
+    "id": "622",
+    "name": "Bright Idea",
+    "brand": "Holo Taco",
+    "type": "Magnetic",
+    "colorFamily": "Orange",
+    "color": "Orange-to-gold metallic flakes with a hot pink to purple shifting highlight",
+    "numCoats": "2",
+    "collection": "Incandescent Magnetics (2026)",
+    "offset": "25"
   }
 ]
