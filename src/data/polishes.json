@@ -1942,7 +1942,8 @@
     "colorFamily": "Green",
     "color": "Forest green jelly base",
     "numCoats": "3",
-    "collection": "Dragon's Lair (2020)"
+    "collection": "Dragon's Lair (2020)",
+    "offset": "30"
   },
   {
     "id": "185",
@@ -1952,7 +1953,8 @@
     "colorFamily": "Purple",
     "color": "Deep magenta jelly base",
     "numCoats": "3",
-    "collection": "Dragon's Lair (2020)"
+    "collection": "Dragon's Lair (2020)",
+    "offset": "30"
   },
   {
     "id": "186",
@@ -2259,7 +2261,8 @@
     "colorFamily": "Green",
     "color": "Teal jelly base with subtle holographic glitters",
     "numCoats": "3",
-    "collection": "Kelli Marissa Series 4 (2021)"
+    "collection": "Kelli Marissa Series 4 (2021)",
+    "offset": "30"
   },
   {
     "id": "215",
@@ -2269,7 +2272,8 @@
     "colorFamily": "Blue",
     "color": "Medium blue with purple to green colour shifting shimmer",
     "numCoats": "2",
-    "collection": "Kelli Marissa Series 4 (2021)"
+    "collection": "Kelli Marissa Series 4 (2021)",
+    "offset": "30"
   },
   {
     "id": "216",
@@ -2279,7 +2283,8 @@
     "colorFamily": "Yellow",
     "color": "Golden yellow with copper to green colour shifting shimmer",
     "numCoats": "3",
-    "collection": "Kelli Marissa Series 4 (2021)"
+    "collection": "Kelli Marissa Series 4 (2021)",
+    "offset": "30"
   },
   {
     "id": "217",
@@ -4355,8 +4360,7 @@
     "colorFamily": "Gold",
     "color": "Earthly olive with golden undertones and micro-flakes",
     "numCoats": "2",
-    "collection": "Metallic Dreams (2022)",
-    "offset": "50"
+    "collection": "Metallic Dreams (2022)"
   },
   {
     "id": "411",
@@ -4366,7 +4370,8 @@
     "colorFamily": "Pink",
     "color": "Cotton candy pink with gold shimmer and sparse hex glitters",
     "numCoats": "3",
-    "collection": "Bubbly (2014)"
+    "collection": "Bubbly (2014)",
+    "offset": "40"
   },
   {
     "id": "412",
@@ -4670,7 +4675,8 @@
     "colorFamily": "Blue",
     "color": "Cornflower blue base with blue iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Shimmering Secrets (2024)"
+    "collection": "Shimmering Secrets (2024)",
+    "offset": "30"
   },
   {
     "id": "441",
@@ -4836,7 +4842,8 @@
     "colorFamily": "White",
     "color": "Off-white with yellow-orange iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "40"
   },
   {
     "id": "457",
@@ -4846,7 +4853,8 @@
     "colorFamily": "Yellow",
     "color": "Warm golden yellow with orange-pink iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "30"
   },
   {
     "id": "458",
@@ -4856,7 +4864,8 @@
     "colorFamily": "Green",
     "color": "Green with pink-yellow iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "40"
   },
   {
     "id": "459",
@@ -4866,7 +4875,8 @@
     "colorFamily": "Blue",
     "color": "Blue-violet with pink iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "30"
   },
   {
     "id": "460",
@@ -4876,7 +4886,8 @@
     "colorFamily": "Purple",
     "color": "Purple-magenta with blue iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "30"
   },
   {
     "id": "461",
@@ -4886,7 +4897,8 @@
     "colorFamily": "Pink",
     "color": "Bubblegum pink with indigo-blue micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "30"
   },
   {
     "id": "462",
@@ -4896,7 +4908,8 @@
     "colorFamily": "Red",
     "color": "Red-coral with pink iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Rock Candy (2024)"
+    "collection": "Rock Candy (2024)",
+    "offset": "40"
   },
   {
     "id": "463",
@@ -4906,7 +4919,8 @@
     "colorFamily": "Blue",
     "color": "Blue jelly base with round green and holographic glitters",
     "numCoats": "3",
-    "collection": "The Powerpuff Girls (2024)"
+    "collection": "The Powerpuff Girls (2024)",
+    "offset": "30"
   },
   {
     "id": "464",
@@ -5077,7 +5091,8 @@
     "colorFamily": "Orange",
     "color": "Burnt orange base with pink shifting shimmer and yellow reflective glitters",
     "numCoats": "2",
-    "collection": "Plant One On Me (2023)"
+    "collection": "Plant One On Me (2023)",
+    "offset": "30"
   },
   {
     "id": "480",
@@ -5860,7 +5875,7 @@
     "brand": "ORLY",
     "type": "Topper",
     "colorFamily": "Blue",
-    "color": "Aqua gkow-in-the-dark topper",
+    "color": "Aqua glow-in-the-dark topper",
     "numCoats": "1",
     "collection": "",
     "suffix": "-dark",
@@ -6013,7 +6028,8 @@
     "colorFamily": "Pink",
     "color": "Ballerina pink base with pink iridescent micro-shimmer",
     "numCoats": "3",
-    "collection": "Mini Advent Calendar (2025)"
+    "collection": "Mini Advent Calendar (2025)",
+    "offset": "30"
   },
   {
     "id": "566",
@@ -6278,7 +6294,8 @@
     "colorFamily": "Green",
     "color": "Sage green base with blue iridescent micro-shimmer",
     "numCoats": "2",
-    "collection": "Garden Variety (2026)"
+    "collection": "Garden Variety (2026)",
+    "offset": "40"
   },
   {
     "id": "591",
@@ -6523,7 +6540,8 @@
     "colorFamily": "Purple",
     "color": "Icy lilac base with blue micro-shimmer",
     "numCoats": "3",
-    "collection": "Holo Taco x Safiya Volume II (2026)"
+    "collection": "Holo Taco x Safiya Volume II (2026)",
+    "offset": "30"
   },
   {
     "id": "614",
